@@ -1,0 +1,21 @@
+# MATLAB & Simulink build/cache artifacts
+slprj/
+sfprj/
+*.slxc
+*.autosave
+*.asv
+*.m~
+*.mex*
+*.p
+*_grt_rtw/
+*_ert_rtw/
+simulink_cache/
+
+# Local publishing helper (kept out of repo)
+publish_to_github.m
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
