@@ -8,6 +8,8 @@ A reproducible MATLAB and Simulink implementation of the **WSCC 3-Machine, 9-Bus
 
 ---
 
+[![View IEEE 9-Bus Load Flow & N-1 Contingency Analysis on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/185394-ieee-9-bus-load-flow-n-1-contingency-analysis)
+
 ## Key Features
 
 - **Clean Simulink Model (`models/IEEE9_Bus_Simulink_Clean.slx`):** 3-phase phasor model (100 MVA, 60 Hz, 16.5 / 18.0 / 13.8 kV generators stepped up to a 230 kV transmission ring) initialized via `power_loadflow`.
