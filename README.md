@@ -2,6 +2,7 @@
 
 A reproducible MATLAB and Simulink implementation of the **WSCC 3-Machine, 9-Bus benchmark system** comparing **Newton-Raphson** and **Gauss-Seidel** load flow solvers, coupled with an automated **N-1 transmission line outage contingency sweep**.
 
+[![View IEEE 9-Bus Load Flow & N-1 Contingency Analysis on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://www.mathworks.com/matlabcentral/fileexchange/185394-ieee-9-bus-load-flow-n-1-contingency-analysis)
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2024b-0076A8?logo=mathworks&logoColor=white)
 ![Simulink](https://img.shields.io/badge/Simulink-Simscape%20Electrical-orange)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
