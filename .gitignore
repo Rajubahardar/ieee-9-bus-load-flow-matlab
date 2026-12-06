@@ -19,3 +19,9 @@ publish_to_github.m
 Thumbs.db
 desktop.ini
 .vscode/
+
+*.mp4
+*.wmv
+*.avi
+*.wav
+temp_*
